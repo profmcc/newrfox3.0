@@ -1,0 +1,37 @@
+2025-11-19 23:52:35,839 - INFO - Database initialized successfully
+2025-11-19 23:52:35,839 - INFO - Starting daily balance update
+2025-11-19 23:52:36,719 - ERROR - Failed to fetch data from GraphQL API: 400 Client Error: Bad Request for url: https://reporting-service.chainflip.io/graphql
+2025-11-19 23:52:36,719 - ERROR - Error fetching broker account: 400 Client Error: Bad Request for url: https://reporting-service.chainflip.io/graphql
+2025-11-19 23:52:36,722 - INFO - Account not found, calculating from swap requests...
+2025-11-19 23:52:37,502 - ERROR - Failed to fetch data from GraphQL API: 400 Client Error: Bad Request for url: https://reporting-service.chainflip.io/graphql
+2025-11-19 23:52:37,503 - ERROR - Error fetching swap requests: 400 Client Error: Bad Request for url: https://reporting-service.chainflip.io/graphql
+2025-11-19 23:52:37,505 - INFO - Successfully fetched data: 0 assets
+2025-11-19 23:52:37,508 - INFO - Stored 0 balances and daily summary
+2025-11-19 23:52:37,508 - INFO - Daily update completed successfully
+2025-11-19 23:54:16,979 - INFO - Database initialized successfully
+2025-11-19 23:54:16,979 - INFO - Starting daily balance update
+2025-11-19 23:54:17,796 - INFO - Successfully fetched account data for broker: cFMeDPtPHccVYdBSJKTtCYuy7rewFNpro3xZBKaCGbSS2xhRi
+2025-11-19 23:54:17,797 - INFO - Successfully fetched data: 1 assets
+2025-11-19 23:54:17,802 - INFO - Stored 1 balances and daily summary
+2025-11-19 23:54:17,802 - INFO - Daily update completed successfully
+2025-11-19 23:57:22,682 - INFO - Database initialized successfully
+2025-11-19 23:57:22,682 - INFO - Starting daily balance update
+2025-11-19 23:57:24,113 - INFO - Successfully fetched broker account data for: cFMeDPtPHccVYdBSJKTtCYuy7rewFNpro3xZBKaCGbSS2xhRi
+2025-11-19 23:57:24,113 - INFO - Earned fees (USDC): 2358700663
+2025-11-19 23:57:24,113 - INFO - Successfully fetched data: 0 assets
+2025-11-19 23:57:24,117 - INFO - Stored 0 balances and daily summary
+2025-11-19 23:57:24,117 - INFO - Daily update completed successfully
+2025-11-19 23:57:45,698 - INFO - Database initialized successfully
+2025-11-19 23:57:45,699 - INFO - Starting daily balance update
+2025-11-19 23:57:48,208 - INFO - Successfully fetched broker account data for: cFMeDPtPHccVYdBSJKTtCYuy7rewFNpro3xZBKaCGbSS2xhRi
+2025-11-19 23:57:48,208 - INFO - Earned fees (USDC): 2358700663
+2025-11-19 23:57:48,208 - INFO - Successfully fetched data: 1 assets
+2025-11-19 23:57:48,213 - INFO - Stored 1 balances and daily summary
+2025-11-19 23:57:48,213 - INFO - Daily update completed successfully
+2025-11-19 23:58:30,263 - INFO - Database initialized successfully
+2025-11-19 23:58:30,263 - INFO - Starting daily balance update
+2025-11-19 23:58:31,052 - INFO - Successfully fetched broker account data for: cFMeDPtPHccVYdBSJKTtCYuy7rewFNpro3xZBKaCGbSS2xhRi
+2025-11-19 23:58:31,053 - INFO - Earned fees (USDC): 2358700663
+2025-11-19 23:58:31,053 - INFO - Successfully fetched data: 1 assets
+2025-11-19 23:58:31,056 - INFO - Stored 1 balances and daily summary
+2025-11-19 23:58:31,056 - INFO - Daily update completed successfully

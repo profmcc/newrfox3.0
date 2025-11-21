@@ -1,0 +1,227 @@
+2025-11-20 00:05:08,873 - INFO - Database initialized successfully
+2025-11-20 00:05:08,873 - INFO - Starting daily balance update
+2025-11-20 00:05:09,539 - INFO - Successfully fetched balances: 4 assets
+2025-11-20 00:05:09,542 - INFO - Stored 4 balances and daily summary
+2025-11-20 00:05:09,542 - INFO - Daily update completed successfully
+2025-11-20 00:26:09,407 - INFO - Database initialized successfully
+2025-11-20 00:26:09,407 - INFO - Starting daily balance update
+2025-11-20 00:26:09,407 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:26:09,691 - INFO - Successfully fetched dashboard data
+2025-11-20 00:26:09,693 - INFO - Successfully fetched data: 0 assets
+2025-11-20 00:26:09,695 - INFO - Stored 0 balances and daily summary
+2025-11-20 00:26:09,695 - INFO - Daily update completed successfully
+2025-11-20 00:26:20,381 - INFO - Database initialized successfully
+2025-11-20 00:26:20,381 - INFO - Starting daily balance update
+2025-11-20 00:26:20,381 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:26:20,613 - INFO - Successfully fetched dashboard data
+2025-11-20 00:26:20,615 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:26:20,616 - ERROR - Daily update failed: NOT NULL constraint failed: balances.currency_name
+2025-11-20 00:26:34,855 - INFO - Database initialized successfully
+2025-11-20 00:26:34,855 - INFO - Starting daily balance update
+2025-11-20 00:26:34,855 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:26:35,088 - INFO - Successfully fetched dashboard data
+2025-11-20 00:26:35,091 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:26:35,094 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:26:35,094 - INFO - Daily update completed successfully
+2025-11-20 00:26:48,803 - INFO - Database initialized successfully
+2025-11-20 00:26:48,803 - INFO - Starting daily balance update
+2025-11-20 00:26:48,803 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:26:49,081 - INFO - Successfully fetched dashboard data
+2025-11-20 00:26:49,083 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:26:49,086 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:26:49,087 - INFO - Daily update completed successfully
+2025-11-20 00:28:18,535 - INFO - Database initialized successfully
+2025-11-20 00:28:18,535 - INFO - Starting daily balance update
+2025-11-20 00:28:18,535 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:28:18,768 - INFO - Successfully fetched dashboard data
+2025-11-20 00:28:18,769 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:28:18,769 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:28:18,772 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:28:18,772 - INFO - Daily update completed successfully
+2025-11-20 00:28:35,671 - INFO - Database initialized successfully
+2025-11-20 00:28:35,671 - INFO - Starting daily balance update
+2025-11-20 00:28:35,671 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:28:35,956 - INFO - Successfully fetched dashboard data
+2025-11-20 00:28:35,959 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:28:35,959 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:28:35,963 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:28:35,963 - INFO - Daily update completed successfully
+2025-11-20 00:29:43,173 - INFO - Database initialized successfully
+2025-11-20 00:29:43,173 - INFO - Starting daily balance update
+2025-11-20 00:29:43,173 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:29:43,412 - INFO - Successfully fetched dashboard data
+2025-11-20 00:29:43,413 - INFO - Fees are 0, checking native ETH balance from RPC...
+2025-11-20 00:29:43,595 - INFO - Found ETH balance: 4998.914648034107 ETH
+2025-11-20 00:29:43,595 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:29:43,595 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:29:43,598 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:29:43,598 - INFO - Daily update completed successfully
+2025-11-20 00:32:53,934 - INFO - Database initialized successfully
+2025-11-20 00:32:53,934 - INFO - Starting daily balance update
+2025-11-20 00:32:53,934 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:32:54,167 - INFO - Successfully fetched dashboard data
+2025-11-20 00:32:54,169 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:32:55,025 - WARNING - No RPC method found for USDT equivalent balance
+2025-11-20 00:32:55,027 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:32:55,027 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:32:55,031 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:32:55,031 - INFO - Daily update completed successfully
+2025-11-20 00:33:22,266 - INFO - Database initialized successfully
+2025-11-20 00:33:22,266 - INFO - Starting daily balance update
+2025-11-20 00:33:22,266 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:33:22,506 - INFO - Successfully fetched dashboard data
+2025-11-20 00:33:22,509 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:33:23,610 - WARNING - No RPC method found for USDT equivalent balance
+2025-11-20 00:33:23,611 - WARNING - Please provide the RPC method name if you know it
+2025-11-20 00:33:23,613 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:33:23,613 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:33:23,618 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:33:23,618 - INFO - Daily update completed successfully
+2025-11-20 00:34:54,869 - INFO - Database initialized successfully
+2025-11-20 00:34:54,869 - INFO - Starting daily balance update
+2025-11-20 00:34:54,869 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:34:55,146 - INFO - Successfully fetched dashboard data
+2025-11-20 00:34:55,147 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:34:55,384 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:34:55,557 - INFO - Found USDT equivalent balance: 322858921134494.56 USDT
+2025-11-20 00:34:55,559 - INFO - Found USDT equivalent balance: 322858921134494.56 USDT
+2025-11-20 00:34:55,559 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:34:55,559 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:34:55,562 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:34:55,562 - INFO - Daily update completed successfully
+2025-11-20 00:35:22,906 - INFO - Database initialized successfully
+2025-11-20 00:35:22,906 - INFO - Starting daily balance update
+2025-11-20 00:35:22,906 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:35:23,154 - INFO - Successfully fetched dashboard data
+2025-11-20 00:35:23,160 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:35:23,430 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:35:23,563 - ERROR - Failed to fetch RPC USDT equivalent: integer division result too large for a float
+2025-11-20 00:35:23,566 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:35:23,566 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:35:23,568 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:35:23,568 - INFO - Daily update completed successfully
+2025-11-20 00:35:45,011 - INFO - Database initialized successfully
+2025-11-20 00:35:45,011 - INFO - Starting daily balance update
+2025-11-20 00:35:45,011 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:35:45,246 - INFO - Successfully fetched dashboard data
+2025-11-20 00:35:45,248 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:35:45,456 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:35:45,642 - INFO - Found USDT equivalent balance: 322836511228574.75 USDT
+2025-11-20 00:35:45,645 - INFO - Found USDT equivalent balance: 322836511228574.75 USDT
+2025-11-20 00:35:45,645 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:35:45,645 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:35:45,649 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:35:45,649 - INFO - Daily update completed successfully
+2025-11-20 00:36:28,066 - INFO - Database initialized successfully
+2025-11-20 00:36:28,067 - INFO - Starting daily balance update
+2025-11-20 00:36:28,067 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:36:28,304 - INFO - Successfully fetched dashboard data
+2025-11-20 00:36:28,305 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:36:28,514 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:36:28,691 - INFO - Found USDT equivalent balance: 322801610420341.3 USDT
+2025-11-20 00:36:28,693 - INFO - Found USDT equivalent balance: 322801610420341.3 USDT
+2025-11-20 00:36:28,693 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:36:28,693 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:36:28,695 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:36:28,695 - INFO - Daily update completed successfully
+2025-11-20 00:37:13,948 - INFO - Database initialized successfully
+2025-11-20 00:37:13,948 - INFO - Starting daily balance update
+2025-11-20 00:37:13,948 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:37:14,180 - INFO - Successfully fetched dashboard data
+2025-11-20 00:37:14,182 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:37:14,433 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:37:14,607 - INFO - Found USDT equivalent balance: 322.7550363278351 USDT
+2025-11-20 00:37:14,610 - INFO - Found USDT equivalent balance: 322.7550363278351 USDT
+2025-11-20 00:37:14,610 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:37:14,610 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:37:14,614 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:37:14,614 - INFO - Daily update completed successfully
+2025-11-20 00:37:33,918 - INFO - Database initialized successfully
+2025-11-20 00:37:33,918 - INFO - Starting daily balance update
+2025-11-20 00:37:33,918 - INFO - Fetching dashboard for address: 0x35339070f178dC4119732982C23F5a8d88D3f8a3
+2025-11-20 00:37:34,152 - INFO - Successfully fetched dashboard data
+2025-11-20 00:37:34,154 - INFO - Fees are 0, checking USDT equivalent balance from RPC...
+2025-11-20 00:37:34,406 - INFO - Calling contract 0x4De2ADb9cB88c10Bf200F76c18035cbB8906b6bC for affiliate ID 26
+2025-11-20 00:37:34,552 - INFO - Found USDT equivalent balance: 322.75430391711683 USDT
+2025-11-20 00:37:34,556 - INFO - Found USDT equivalent balance: 322.75430391711683 USDT
+2025-11-20 00:37:34,557 - INFO - Full dashboard data: {
+  "count": 0,
+  "volume": 0,
+  "fees": 0,
+  "totalVolume": 0,
+  "totalCount": 0,
+  "chains": []
+}
+2025-11-20 00:37:34,557 - INFO - Successfully fetched data: 1 assets
+2025-11-20 00:37:34,561 - INFO - Stored 1 balances and daily summary
+2025-11-20 00:37:34,561 - INFO - Daily update completed successfully

@@ -1,0 +1,260 @@
+2025-10-28 13:10:57,566 - INFO - Database initialized successfully
+2025-10-28 13:10:57,566 - INFO - Starting daily balance update
+2025-10-28 13:10:59,209 - INFO - Successfully fetched data: 11 currencies
+2025-10-28 13:10:59,211 - INFO - Stored 11 balances and daily summary
+2025-10-28 13:10:59,211 - INFO - Daily update completed successfully
+2025-10-28 13:57:26,666 - INFO - Database initialized successfully
+2025-10-28 13:57:26,666 - INFO - Starting daily balance update
+2025-10-28 13:57:27,747 - INFO - Successfully fetched data: 11 currencies
+2025-10-28 13:57:27,751 - INFO - Stored 11 balances and daily summary
+2025-10-28 13:57:27,751 - INFO - Daily update completed successfully
+2025-10-28 14:14:02,689 - INFO - Database initialized successfully
+2025-10-28 14:14:02,689 - INFO - Starting daily balance update
+2025-10-28 14:14:04,039 - INFO - Successfully fetched data: 11 currencies
+2025-10-28 14:14:04,044 - INFO - Stored 11 balances and daily summary
+2025-10-28 14:14:04,044 - INFO - Daily update completed successfully
+2025-10-29 09:54:25,425 - INFO - Database initialized successfully
+2025-10-29 09:54:25,425 - INFO - Starting daily balance update
+2025-10-29 09:54:26,546 - INFO - Successfully fetched data: 11 currencies
+2025-10-29 09:54:26,553 - INFO - Stored 11 balances and daily summary
+2025-10-29 09:54:26,553 - INFO - Daily update completed successfully
+2025-10-29 11:53:57,395 - INFO - Database initialized successfully
+2025-10-29 11:53:57,396 - INFO - Starting daily balance update
+2025-10-29 11:53:58,410 - INFO - Successfully fetched data: 11 currencies
+2025-10-29 11:53:58,417 - ERROR - Daily update failed: table daily_summary has no column named eth_daily_increase
+2025-10-29 11:54:05,491 - INFO - Database initialized successfully
+2025-10-29 11:54:05,491 - INFO - Starting daily balance update
+2025-10-29 11:54:06,388 - INFO - Successfully fetched data: 11 currencies
+2025-10-29 11:54:06,390 - ERROR - Daily update failed: table daily_summary has no column named eth_daily_increase
+2025-10-29 11:54:31,094 - INFO - Database initialized successfully
+2025-10-29 11:54:31,094 - INFO - Starting daily balance update
+2025-10-29 11:54:31,976 - INFO - Successfully fetched data: 11 currencies
+2025-10-29 11:54:31,979 - INFO - Stored 11 balances and daily summary
+2025-10-29 11:54:31,979 - INFO - Daily update completed successfully
+2025-10-29 11:55:21,981 - INFO - Database initialized successfully
+2025-10-29 11:55:21,981 - INFO - Starting daily balance update
+2025-10-29 11:55:22,988 - INFO - Successfully fetched data: 11 currencies
+2025-10-29 11:55:22,992 - INFO - Stored 11 balances and daily summary
+2025-10-29 11:55:22,992 - INFO - Daily update completed successfully
+2025-10-30 00:00:02,365 - INFO - Database initialized successfully
+2025-10-30 00:00:02,365 - INFO - Database initialized successfully
+2025-10-30 00:00:02,366 - INFO - Starting daily balance update
+2025-10-30 00:00:02,366 - INFO - Starting daily balance update
+2025-10-30 00:00:03,565 - INFO - Successfully fetched data: 11 currencies
+2025-10-30 00:00:03,565 - INFO - Successfully fetched data: 11 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-10-30 00:00:03,573 - INFO - Stored 11 balances and daily summary
+2025-10-30 00:00:03,573 - INFO - Stored 11 balances and daily summary
+2025-10-30 00:00:03,574 - INFO - Daily update completed successfully
+2025-10-30 00:00:03,574 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-10-28: $27966.86 USD (11 currencies)
+2025-10-31 00:00:00,754 - INFO - Database initialized successfully
+2025-10-31 00:00:00,754 - INFO - Database initialized successfully
+2025-10-31 00:00:00,754 - INFO - Starting daily balance update
+2025-10-31 00:00:00,754 - INFO - Starting daily balance update
+2025-10-31 00:00:01,747 - INFO - Successfully fetched data: 11 currencies
+2025-10-31 00:00:01,747 - INFO - Successfully fetched data: 11 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-10-31 00:00:01,756 - INFO - Stored 11 balances and daily summary
+2025-10-31 00:00:01,756 - INFO - Stored 11 balances and daily summary
+2025-10-31 00:00:01,756 - INFO - Daily update completed successfully
+2025-10-31 00:00:01,756 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-10-28: $27966.86 USD (11 currencies)
+2025-11-01 00:00:00,685 - INFO - Database initialized successfully
+2025-11-01 00:00:00,685 - INFO - Database initialized successfully
+2025-11-01 00:00:00,686 - INFO - Starting daily balance update
+2025-11-01 00:00:00,686 - INFO - Starting daily balance update
+2025-11-01 00:00:02,806 - INFO - Successfully fetched data: 11 currencies
+2025-11-01 00:00:02,806 - INFO - Successfully fetched data: 11 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-01 00:00:02,818 - INFO - Stored 11 balances and daily summary
+2025-11-01 00:00:02,818 - INFO - Stored 11 balances and daily summary
+2025-11-01 00:00:02,818 - INFO - Daily update completed successfully
+2025-11-01 00:00:02,818 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-10-28: $27966.86 USD (11 currencies)
+2025-11-04 00:00:44,680 - INFO - Database initialized successfully
+2025-11-04 00:00:44,680 - INFO - Database initialized successfully
+2025-11-04 00:00:44,681 - INFO - Starting daily balance update
+2025-11-04 00:00:44,681 - INFO - Starting daily balance update
+2025-11-04 00:00:45,715 - INFO - Successfully fetched data: 11 currencies
+2025-11-04 00:00:45,715 - INFO - Successfully fetched data: 11 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-04 00:00:45,727 - INFO - Stored 11 balances and daily summary
+2025-11-04 00:00:45,727 - INFO - Stored 11 balances and daily summary
+2025-11-04 00:00:45,727 - INFO - Daily update completed successfully
+2025-11-04 00:00:45,727 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-04: $27225.96 USD (11 currencies)
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-10-28: $27966.86 USD (11 currencies)
+2025-11-06 00:00:01,572 - INFO - Database initialized successfully
+2025-11-06 00:00:01,572 - INFO - Database initialized successfully
+2025-11-06 00:00:01,573 - INFO - Starting daily balance update
+2025-11-06 00:00:01,573 - INFO - Starting daily balance update
+2025-11-06 00:00:02,669 - INFO - Successfully fetched data: 8 currencies
+2025-11-06 00:00:02,669 - INFO - Successfully fetched data: 8 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-06 00:00:02,682 - INFO - Stored 8 balances and daily summary
+2025-11-06 00:00:02,682 - INFO - Stored 8 balances and daily summary
+2025-11-06 00:00:02,682 - INFO - Daily update completed successfully
+2025-11-06 00:00:02,682 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-06: $81.26 USD (8 currencies)
+2025-11-04: $27225.96 USD (11 currencies)
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-10-28: $27966.86 USD (11 currencies)
+2025-11-15 00:00:02,019 - INFO - Database initialized successfully
+2025-11-15 00:00:02,019 - INFO - Database initialized successfully
+2025-11-15 00:00:02,019 - INFO - Starting daily balance update
+2025-11-15 00:00:02,019 - INFO - Starting daily balance update
+2025-11-15 00:00:04,789 - INFO - Successfully fetched data: 9 currencies
+2025-11-15 00:00:04,789 - INFO - Successfully fetched data: 9 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-15 00:00:04,797 - INFO - Stored 9 balances and daily summary
+2025-11-15 00:00:04,797 - INFO - Stored 9 balances and daily summary
+2025-11-15 00:00:04,797 - INFO - Daily update completed successfully
+2025-11-15 00:00:04,797 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-15: $2764.73 USD (9 currencies)
+2025-11-06: $81.26 USD (8 currencies)
+2025-11-04: $27225.96 USD (11 currencies)
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-10-29: $27658.80 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 11.113191, USDT: 0.000000, WBTC: 0.000000
+2025-11-17 00:00:05,926 - INFO - Database initialized successfully
+2025-11-17 00:00:05,926 - INFO - Database initialized successfully
+2025-11-17 00:00:05,927 - INFO - Starting daily balance update
+2025-11-17 00:00:05,927 - INFO - Starting daily balance update
+2025-11-17 00:00:06,794 - INFO - Successfully fetched data: 9 currencies
+2025-11-17 00:00:06,794 - INFO - Successfully fetched data: 9 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-17 00:00:06,800 - INFO - Stored 9 balances and daily summary
+2025-11-17 00:00:06,800 - INFO - Stored 9 balances and daily summary
+2025-11-17 00:00:06,800 - INFO - Daily update completed successfully
+2025-11-17 00:00:06,800 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-17: $2833.33 USD (9 currencies)
+2025-11-15: $2764.73 USD (9 currencies)
+2025-11-06: $81.26 USD (8 currencies)
+2025-11-04: $27225.96 USD (11 currencies)
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-10-30: $27518.79 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 38.343885, USDT: 0.000000, WBTC: 0.000000
+2025-11-18 00:00:01,398 - INFO - Database initialized successfully
+2025-11-18 00:00:01,398 - INFO - Database initialized successfully
+2025-11-18 00:00:01,398 - INFO - Starting daily balance update
+2025-11-18 00:00:01,398 - INFO - Starting daily balance update
+2025-11-18 00:00:02,684 - INFO - Successfully fetched data: 9 currencies
+2025-11-18 00:00:02,684 - INFO - Successfully fetched data: 9 currencies
+/Users/chrismccarthy/relay_tracker.py:112: DeprecationWarning: The default datetime adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:149: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+/Users/chrismccarthy/relay_tracker.py:179: DeprecationWarning: The default date adapter is deprecated as of Python 3.12; see the sqlite3 documentation for suggested replacement recipes
+  cursor.execute('''
+2025-11-18 00:00:02,697 - INFO - Stored 9 balances and daily summary
+2025-11-18 00:00:02,697 - INFO - Stored 9 balances and daily summary
+2025-11-18 00:00:02,697 - INFO - Daily update completed successfully
+2025-11-18 00:00:02,697 - INFO - Daily update completed successfully
+
+=== Recent Daily Summary ===
+2025-11-18: $2862.80 USD (9 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 29.580072, USDT: 0.000000, WBTC: 0.000000
+2025-11-17: $2833.33 USD (9 currencies)
+2025-11-15: $2764.73 USD (9 currencies)
+2025-11-06: $81.26 USD (8 currencies)
+2025-11-04: $27225.96 USD (11 currencies)
+2025-11-01: $27073.18 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 27.627048, USDT: 0.000000, WBTC: 0.000000
+2025-10-31: $26935.68 USD (11 currencies)
+  Daily Increases: ETH: 0.000000, USDC: 4.603486, USDT: 0.000000, WBTC: 0.000000
+2025-11-19 23:43:17,253 - INFO - Database initialized successfully
+2025-11-19 23:43:17,253 - INFO - Starting daily balance update
+2025-11-19 23:43:18,773 - INFO - Successfully fetched data: 9 currencies
+2025-11-19 23:43:18,780 - INFO - Stored 9 balances and daily summary
+2025-11-19 23:43:18,781 - INFO - Daily update completed successfully
